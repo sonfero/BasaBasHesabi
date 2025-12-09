@@ -1,0 +1,18 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+
+# Build outputs
+/app/build
+/app/release
+/app/debug
+*.apk
+*.aab
